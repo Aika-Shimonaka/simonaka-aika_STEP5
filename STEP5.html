@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>STEP5</title>
+    <style>
+body {
+    font-family: sans-serif;
+    margin: 24px;
+    }
+
+    #displayArea {
+    margin-top: 12px;
+    min-height: 1.5em;
+    padding: 8px;
+    border: 1px solid #ccc;
+    background-color: #fff;
+    }
+
+    #displayArea.highlight {
+    background-color: #fff3a0;
+    border-color: #d8b400;
+    }
+
+    .button-row {
+    margin-top: 8px;
+    display: flex;
+    gap: 8px;
+    }
+
+    #addCount {
+    margin-top: 12px;
+    font-weight: bold;
+    }
+
+    table {
+    margin-top: 8px;
+    border-collapse: collapse;
+    min-width: 360px;
+    }
+
+    th, td {
+    border: 1px solid #ccc;
+    padding: 6px 10px;
+    text-align: left;
+    }
+</style>
+</head>
+<body>
+<h1>設問1・設問2</h1>
+
+<label for="textInput">テキスト入力:</label>
+<input id="textInput" type="text" />
+
+<div class="button-row">
+    <button id="showButton" type="button">表示</button>
+    <button id="bgButton" type="button">背景色を変更</button>
+</div>
+
+<div id="displayArea"></div>
+
+<p id="addCount">追加回数: 0</p>
+
+<table>
+    <thead>
+    <tr>
+        <th>テキスト</th>
+        <th>操作</th>
+    </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="STEP5.js"></script>
+</body>
+</html>
